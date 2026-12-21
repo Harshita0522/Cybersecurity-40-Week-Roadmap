@@ -1,0 +1,31 @@
+OverTheWire Bandit — Levels 0 to 5
+
+Objective
+
+Learn basic Linux commands and file navigation through practical security challenges.
+
+Skills Practised
+- SSH: Connecting to a remote Linux server securely.
+- ls: Listing files and directories.
+- cd: Navigating directories.
+- cat: Reading file contents.
+- file: Identifying file types.
+- find: Locating files using search criteria.
+
+Key Learning
+1. Understood how SSH authentication works.
+2. Practised navigating Linux directories.
+3. Identified hidden files.
+4. Read files containing challenge information.
+5. Used file-search techniques.
+
+Security Relevance
+
+These commands are useful for:
+- Investigating suspicious files.
+- Navigating compromised Linux systems.
+- Analysing file permissions.
+- Performing basic SOC investigations.
+
+Important
+Never publish Bandit passwords, credentials or secret challenge answers in a public repository.
